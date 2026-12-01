@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "Bu çalışmayı kullanırsanız lütfen aşağıdaki şekilde atıf yapın."
+title: "Reduction of Forward Kinematic Errors Arising from Nominal DH Parameters of a 6-Axis Robotic Arm Using Artificial Neural Networks"
+authors:
+  - family-names: "Kara"
+    given-names: "Hazal"
+    orcid: "https://orcid.org/0009-0006-9789-4363"
+  - family-names: "Sancaktar"
+    given-names: "İdris"
+    orcid: "https://orcid.org/0000-0002-4790-0124"
+url: "https://github.com/hazalkara/dh-forward-kinematics-ann"
+keywords:
+  - forward kinematics
+  - Denavit-Hartenberg
+  - artificial neural network
+  - industrial robot
+  - UR5
+preferred-citation:
+  type: conference-paper
+  title: "Reduction of Forward Kinematic Errors Arising from Nominal DH Parameters of a 6-Axis Robotic Arm Using Artificial Neural Networks"
+  authors:
+    - family-names: "Kara"
+      given-names: "Hazal"
+      orcid: "https://orcid.org/0009-0006-9789-4363"
+    - family-names: "Sancaktar"
+      given-names: "İdris"
+      orcid: "https://orcid.org/0000-0002-4790-0124"
+  collection-title: "18th International İstanbul Scientific Research Congress Proceedings Book - Volume 3"
+  isbn: "978-9952-610-19-2"
+  doi: "10.30546/19023.978-9952-610-19-2.2025.5114"
+  year: 2025
