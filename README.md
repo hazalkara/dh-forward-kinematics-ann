@@ -6,4 +6,8 @@ Bu çalışmada, üretim sapmaları nedeniyle nominal Denavit-Hartenberg (DH) pa
 
 **Sonuç:** YSA, toplam (XYZ) konum hatasını **2,848 mm'den 0,159 mm'ye** indirerek **%94,41** iyileşme sağlamıştır (X: %93,01 · Y: %93,59 · Z: %97,84).
 
+<p align="center">
+  <img src="docs/rmse_karsilastirma.svg" width="75%" alt="Yöntemlere göre XYZ konum hatası">
+</p>
+
 İlgili çalışma: [Yüksek lisans tezi — YSA + Diferansiyel Evrim ile kinematik kalibrasyon](https://github.com/hazalkara/robot-kinematic-calibration)

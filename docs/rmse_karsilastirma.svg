@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" font-family="Arial, Helvetica, sans-serif">
+<rect width="640" height="300" fill="#ffffff"/>
+<text x="320.0" y="26" text-anchor="middle" font-size="15" fill="#222">Yöntemlere göre XYZ konum hatası (RMSE, mm)</text>
+<line x1="140.0" y1="42" x2="140.0" y2="268" stroke="#e5e5e5"/>
+<text x="140.0" y="284" text-anchor="middle" font-size="11" fill="#666">0</text>
+<line x1="205.0" y1="42" x2="205.0" y2="268" stroke="#e5e5e5"/>
+<text x="205.0" y="284" text-anchor="middle" font-size="11" fill="#666">0,5</text>
+<line x1="270.0" y1="42" x2="270.0" y2="268" stroke="#e5e5e5"/>
+<text x="270.0" y="284" text-anchor="middle" font-size="11" fill="#666">1</text>
+<line x1="335.0" y1="42" x2="335.0" y2="268" stroke="#e5e5e5"/>
+<text x="335.0" y="284" text-anchor="middle" font-size="11" fill="#666">1,5</text>
+<line x1="400.0" y1="42" x2="400.0" y2="268" stroke="#e5e5e5"/>
+<text x="400.0" y="284" text-anchor="middle" font-size="11" fill="#666">2</text>
+<line x1="465.0" y1="42" x2="465.0" y2="268" stroke="#e5e5e5"/>
+<text x="465.0" y="284" text-anchor="middle" font-size="11" fill="#666">2,5</text>
+<line x1="530.0" y1="42" x2="530.0" y2="268" stroke="#e5e5e5"/>
+<text x="530.0" y="284" text-anchor="middle" font-size="11" fill="#666">3</text>
+<text x="130" y="74" text-anchor="end" font-size="13" fill="#222">Nominal</text>
+<rect x="140" y="56" width="370.2" height="26" fill="#B4B2A9"/>
+<text x="516.2" y="74" font-size="12" fill="#222">2,848 mm</text>
+<text x="130" y="118" text-anchor="end" font-size="13" fill="#222">Ridge Regresyon</text>
+<rect x="140" y="100" width="270.4" height="26" fill="#9FE1CB"/>
+<text x="416.4" y="118" font-size="12" fill="#222">2,080 mm  (%26,97)</text>
+<text x="130" y="162" text-anchor="end" font-size="13" fill="#222">Bagged Tree</text>
+<rect x="140" y="144" width="217.4" height="26" fill="#9FE1CB"/>
+<text x="363.4" y="162" font-size="12" fill="#222">1,672 mm  (%41,31)</text>
+<text x="130" y="206" text-anchor="end" font-size="13" fill="#222">SVR</text>
+<rect x="140" y="188" width="113.0" height="26" fill="#9FE1CB"/>
+<text x="259.0" y="206" font-size="12" fill="#222">0,869 mm  (%69,49)</text>
+<text x="130" y="250" text-anchor="end" font-size="13" fill="#222" font-weight="bold">YSA</text>
+<rect x="140" y="232" width="20.7" height="26" fill="#1D9E75"/>
+<text x="166.7" y="250" font-size="12" fill="#222" font-weight="bold">0,159 mm  (%94,41)</text>
+</svg>
